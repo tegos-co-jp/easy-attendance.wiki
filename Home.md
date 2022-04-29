@@ -33,3 +33,5 @@ https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/#tag
 
 ## プラグイン画像のサイズ
 https://developer.wordpress.org/plugins/wordpress-org/plugin-assets/
+* banner-772x250.png
+* icon-256x256.png
