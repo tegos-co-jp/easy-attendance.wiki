@@ -11,3 +11,11 @@ Welcome to the easy-attendance wiki!
 * 解凍したものからBlank-WordPress.potをプラグイン名にリネームしplugins/{対象}/languages配下に入れる
 * poeditで開く->エラーになるが正しい動き（画像参照）
 * ソースから抽出を選択
+
+## バージョンアップの方法
+* 前準備として翻訳対象を'__('でくくっておく
+
+## （参考）ダッシュアイコン
+https://developer.wordpress.org/resource/dashicons/#welcome-add-page
+easy attendanceはこれを使用した
+https://developer.wordpress.org/resource/dashicons/#calendar
