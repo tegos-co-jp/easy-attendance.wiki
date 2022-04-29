@@ -21,3 +21,6 @@ https://developer.wordpress.org/resource/dashicons/#welcome-add-page
 easy attendanceはこれを使用した
 
 https://developer.wordpress.org/resource/dashicons/#calendar
+
+## readme validator
+https://ja.wordpress.org/plugins/developers/readme-validator/
