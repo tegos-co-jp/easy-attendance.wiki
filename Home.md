@@ -24,3 +24,6 @@ https://developer.wordpress.org/resource/dashicons/#calendar
 
 ## readme validator
 https://ja.wordpress.org/plugins/developers/readme-validator/
+
+## 新規の登録先
+https://ja.wordpress.org/plugins/developers/add/
