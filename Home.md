@@ -27,3 +27,6 @@ https://ja.wordpress.org/plugins/developers/readme-validator/
 
 ## 新規の登録先
 https://ja.wordpress.org/plugins/developers/add/
+
+## バージョンアップ時のtag規則
+https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/#tags
