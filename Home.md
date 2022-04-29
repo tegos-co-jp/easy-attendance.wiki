@@ -17,5 +17,7 @@ Welcome to the easy-attendance wiki!
 
 ## （参考）ダッシュアイコン
 https://developer.wordpress.org/resource/dashicons/#welcome-add-page
+
 easy attendanceはこれを使用した
+
 https://developer.wordpress.org/resource/dashicons/#calendar
