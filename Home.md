@@ -1,5 +1,8 @@
 Welcome to the easy-attendance wiki!
 
+## はじめに
+プラグイン開発を行う際に見るべきサイト
+https://wpdocs.osdn.jp/%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E7%99%BB%E9%8C%B2%E3%81%A8%E5%AE%A3%E4%BC%9D
 
 ## 国際化対応メモ
 * 前準備として翻訳対象を'__('でくくっておく
