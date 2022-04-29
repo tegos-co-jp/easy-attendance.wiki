@@ -30,3 +30,6 @@ https://ja.wordpress.org/plugins/developers/add/
 
 ## バージョンアップ時のtag規則
 https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/#tags
+
+## プラグイン画像のサイズ
+https://developer.wordpress.org/plugins/wordpress-org/plugin-assets/
