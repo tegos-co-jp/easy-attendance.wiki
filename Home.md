@@ -38,3 +38,8 @@ https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/#tag
 https://developer.wordpress.org/plugins/wordpress-org/plugin-assets/
 * banner-772x250.png
 * icon-256x256.png
+
+## 参考
+wp-to-trrello
+https://plugins.svn.wordpress.org/wp-to-trello 
+
