@@ -43,3 +43,11 @@ https://developer.wordpress.org/plugins/wordpress-org/plugin-assets/
 wp-to-trrello
 https://plugins.svn.wordpress.org/wp-to-trello 
 
+## アップデートの方法
+* 基本はsvnでの作業
+* trunkがメインブランチのようなもの
+* trunkで作業してリリースできそうになったらtagsにtrunkをコピーする（svn cp trunk tags/1.1.0）
+* コミット（svn commit -m "Tag　1.1.0"）
+
+
+
