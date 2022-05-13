@@ -14,6 +14,8 @@ Welcome to the easy-attendance wiki!
 * 解凍したものからBlank-WordPress.potをプラグイン名にリネームしplugins/{対象}/languages配下に入れる
 * poeditで開く->エラーになるが正しい動き（画像参照）
 * ソースから抽出を選択
+<img width="1029" alt="image" src="https://user-images.githubusercontent.com/92899345/168233707-49607c26-b8b9-4681-9664-b712ac914333.png">
+
 
 ## バージョンアップの方法
 * 前準備として翻訳対象を'__('でくくっておく
