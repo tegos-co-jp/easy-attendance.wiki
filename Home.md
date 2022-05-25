@@ -51,6 +51,14 @@ https://plugins.svn.wordpress.org/wp-to-trello
 * trunkがメインブランチのようなもの
 * trunkで作業してリリースできそうになったらtagsにtrunkをコピーする（svn cp trunk tags/1.1.0）
 * コミット（svn commit -m "Tag　1.1.0"）
+* しばらくすると公式に反映される。
+![image](https://user-images.githubusercontent.com/92899345/170155038-32786c50-fb48-435b-8e35-18ad616ea5d4.png)
+
+
+## wordpressのバージョンが上がってテストしたとき
+* readme.txtの「Tested up to: X.X」をテストしたバージョンに変更する
+* 後は通常のアップデートと同じ
+
 
 
 ***
