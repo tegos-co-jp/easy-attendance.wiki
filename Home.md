@@ -49,6 +49,7 @@ https://plugins.svn.wordpress.org/wp-to-trello
 ## アップデートの方法
 * 基本はsvnでの作業
 * trunkがメインブランチのようなもの
+* 普段はdockerの下で作業して行けそうだったらtrunkに上げて「svn commit -m "※readmeのバージョン記載と同じにしてます"」
 * trunkで作業してリリースできそうになったらtagsにtrunkをコピーする（svn cp trunk tags/1.1.0）
 * コミット（svn commit -m "Tag　1.1.0"）
 * しばらくすると公式に反映される。
